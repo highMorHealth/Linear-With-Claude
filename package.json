@@ -1,0 +1,26 @@
+{
+  "name": "linear-with-claude",
+  "version": "1.0.0",
+  "description": "Linear Integration Toolkit for Claude AI",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "import": "node scripts/import-to-linear.js",
+    "verify": "node scripts/verify-import.js",
+    "clean": "node scripts/delete-all-issues.js",
+    "update-milestones": "node scripts/update-milestone-dates.js"
+  },
+  "keywords": [
+    "linear",
+    "claude",
+    "integration",
+    "automation"
+  ],
+  "author": "HighMor Team",
+  "license": "ISC",
+  "dependencies": {
+    "@linear/sdk": "^33.0.0",
+    "csv-parse": "^5.5.6",
+    "dotenv": "^16.4.5"
+  }
+}

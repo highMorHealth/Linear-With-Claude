@@ -1,0 +1,7 @@
+Title,Description,Priority,Status,Estimate,Labels,Milestone
+[M1] Example Milestone Header,This is a milestone header issue,1,Backlog,1 week,"infrastructure,phase-1",Milestone 1
+Setup project structure,Initialize the project with necessary dependencies and folder structure,2,Backlog,2 days,"infrastructure,setup",Milestone 1
+Configure development environment,Set up development tools and environment variables,2,Backlog,1 day,"infrastructure,setup",Milestone 1
+[M2] Another Milestone,Second milestone description,1,Backlog,2 weeks,"backend,api",Milestone 2
+Build API endpoints,Create REST API endpoints for core functionality,1,Backlog,1 week,"backend,api",Milestone 2
+Implement authentication,Add user authentication and authorization,1,Backlog,1 week,"backend,auth,security",Milestone 2
